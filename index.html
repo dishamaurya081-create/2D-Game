@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DodgeLife Meme Game</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: #0f2027;
+            font-family: Arial;
+            color: white;
+        }
+
+        #menu {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width:100%;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background: cyan;
+            cursor: pointer;
+        }
+
+        img {
+            max-width: 260px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<canvas id="gameCanvas" tabindex="1"></canvas>
+
+<div id="menu">
+    <h1>DodgeLife 😄</h1>
+    <p>Avoid chaos & survive</p>
+    <p><b>Controls:</b> Arrow Keys / WASD</p>
+    <button onclick="startGame()">Start Game</button>
+</div>
+
+<script src="gamefinal5.js"></script>
+
+</body>
+</html>
